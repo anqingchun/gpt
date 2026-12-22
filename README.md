@@ -74,12 +74,12 @@ ChatGPT Plus / Pro 订阅充值，24 小时自助下单。
 
 ## 网站预览
 
-[![ProdClub 网站预览](assets/prodclub-homepage.jpg "上传预览图")](https://prodclub.ai/r/ZA76FR)
+[![ProdClub 网站预览](assets/prodclub-homepage.png "上传预览图")](https://prodclub.xyz/r/2YU28M)
 
 ## 客服联系
 
-- 微信客服：**tuffycn**
-- QQ 客服：**1412323041**
+- 微信客服：**STOPALLSOUNDS12138**
+- QQ 客服：**1623783372**
 
 ## QQ 交流 & 售后 & 福利群
 
